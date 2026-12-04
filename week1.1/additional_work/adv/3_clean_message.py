@@ -9,5 +9,15 @@ raw_message = input("Type a message to tidy: ")
 
 # TODO: apply a sequence of string methods to produce a cleaned_message
 # Example methods: strip, title, replace, lower, upper
+cleaned_message = raw_message.strip()
+cleaned_message = " ".join(cleaned_message.split())
+cleaned_message = cleaned_message.lower()
+cleaned_message = cleaned_message.title()
+
 # TODO: display the original and cleaned messages
 # Extension: display the character counts for each version
+print(f"Original: '{raw_message}'")
+print(f"Cleaned: '{cleaned_message}")
+
+print(f"Original length: {len(raw_message)}")
+print(f"Cleaned length: {len(cleaned_message)}")
