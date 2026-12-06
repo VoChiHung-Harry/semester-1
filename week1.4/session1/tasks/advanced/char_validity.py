@@ -17,6 +17,18 @@ def valid_char_in_string(popList, charSet):
     characters not in charSet, or invalid charSet. Otherwise, returns
     a Boolean True. Examples of valid charSet are ['0', '1'], ['-', '*'].
     """
+    if len(charSet) == 0: #Invalid charSet - empty
+        return False
+    if c in charSet:
+        if not isinstance(c,str) or len(c) != 1: #Invalid charSet - any item is not a single_character string
+            return False
+
+    # Return False if any string contains a character not in charSet:
+    for string in popList:
+        for ch in string:
+            if ch not in charSet:
+                return False
+    return True            
 
 # test data
 

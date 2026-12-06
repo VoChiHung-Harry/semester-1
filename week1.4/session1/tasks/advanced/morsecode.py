@@ -30,8 +30,11 @@ def string_to_morse_code(string):
              ':': '---...', ',': '--..--', '=': '-...-',  '!': '-.-.--',
              '.': '.-.-.-', '-': '-....-', '+': '.-.-.',  '"': '.-..-.',
              '?': '..--..', '/': '-..-.'}
+    result = [] #Create a list to append the code
+    for ch in string.upper():   #dict only have uppercase letter so use .upper()
+        result.append(mcode[ch])#find the value depend on the key
 
-
+    return " ".join(result)    
 # test data
 
 # .... . .-.. .-.. ---   .-- --- .-. .-.. -.. -.-.--
