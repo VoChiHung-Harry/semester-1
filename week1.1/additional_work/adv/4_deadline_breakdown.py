@@ -8,6 +8,16 @@
 minutes_remaining_input = input("Minutes remaining until the deadline: ")
 
 # TODO: convert the input to an integer
-# TODO: calculate whole days, leftover hours, and remaining minutes
-# TODO: print the breakdown using f-strings
+minutes_remaining = int(minutes_remaining_input)
+
 # Extension: detect negative values and print a warning instead
+if minutes_remaining < 0:
+    print("Warning: the deadline has been already passed!")
+# TODO: calculate whole days, leftover hours, and remaining minutes
+else:
+    days = minutes_remaining // (24*60)
+    hours = (minutes_remaining % (24*60)) // 60
+    minutes = minutes_remaining % 60
+
+# TODO: print the breakdown using f-strings
+    print(f"{days} days, {hours} hours, {minutes} minutes remaining")
