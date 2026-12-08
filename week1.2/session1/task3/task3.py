@@ -16,5 +16,5 @@ strawberry_occur = fruit.count("strawberry")
 print(strawberry_occur)
 
 # Unpack tuple into variables
-(a, b, c) = fruit
-print(a,b,c)
+(first, second, third) = fruit
+print(first, second, third)
