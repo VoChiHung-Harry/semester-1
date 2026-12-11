@@ -6,6 +6,27 @@
 # open and read the file 
 # and count how many instances of each letter are in the program
 # hint: use a dictionary!
+def letter_frequency(filename):
+    """Return a dictionary of how many times each letter appear in a fli e."""
+    counts = {}
+    try:
+        with open(filename) as infile:
+            text = infile.read()
+    except FileNotFoundError:
+        print(f"Error: {filename} is not found.")
+        return counts
+    
+    for ch in text.lower():
+        if ch.isalpha():
+            if ch in counts:
+                counts[ch] += 1 
+            else:
+                counts[ch] = 1 
+    return counts 
+
+for filename in ["code.txt", "story.txt"]:
+    print(filename)
+    print("letter frequency:", letter_frequency(filename))
 
 # Additional hints:
 # - You could handle the case where the file might not exist with try-except
